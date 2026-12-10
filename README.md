@@ -7,7 +7,7 @@
 Explore the menu. Find a restaurant. Build your bag. Enjoy the rush.
 
 [![Live demo](https://img.shields.io/badge/Explore_the_live_demo-FF5A36?style=for-the-badge&logo=vercel&logoColor=white)](https://crave-rush.vercel.app/)
-[![GitHub](https://img.shields.io/badge/View_source-1F241D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harvir011/CraveRush)
+[![GitHub](https://img.shields.io/badge/View_source-1F241D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anweshasharma2095-lab/CraveRush)
 
 <br>
 
