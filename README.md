@@ -51,6 +51,7 @@ The current Vite/React entry point hosts the original multi-page experience in a
 | Read and write demo reviews | Complete a simulated checkout | View a visual order tracking experience |
 
 > **Demo project:** Checkout does not charge a card or send an order to a restaurant. Tracking is a frontend simulation. Browser data stays on the device where you use the site.
+> **Sample Data:** Restaurant listings, menu items, prices, ratings, delivery estimates, and promotional offers are for demonstration purposes only. CraveRush does not represent real restaurant partnerships or guarantee actual food delivery.
 
 ## 🚀 Run it locally
 
