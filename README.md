@@ -57,9 +57,16 @@ The current Vite/React entry point hosts the original multi-page experience in a
 You need a recent version of **Node.js** and npm.
 
 ```bash
-git clone https://github.com/harvir011/CraveRush.git
+# Clone the repository
+git clone https://github.com/anweshasharma2095-lab/CraveRush.git
+
+# Open the project folder
 cd CraveRush
+
+# Install dependencies
 npm ci
+
+# Start the development server
 npm run dev
 ```
 
@@ -107,6 +114,6 @@ The frontend uses JavaScript Promises for simulated catalog loading and checkout
 
 ### Hungry yet? Find your next favorite bite.
 
-[Open CraveRush](https://crave-rush.vercel.app/) · [Browse the source](https://github.com/harvir011/CraveRush)
+[Open CraveRush](https://crave-rush.vercel.app/) · [Browse the source](https://github.com/anweshasharma2095-lab/CraveRush)
 
 </div>
