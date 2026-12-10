@@ -6,7 +6,7 @@
 
 Explore the menu. Find a restaurant. Build your bag. Enjoy the rush.
 
-[![Live demo](https://img.shields.io/badge/Explore_the_live_demo-FF5A36?style=for-the-badge&logo=vercel&logoColor=white)](https://crave-rush.vercel.app/)
+[![Live demo](https://img.shields.io/badge/Explore_the_live_demo-FF5A36?style=for-the-badge&logo=vercel&logoColor=white)](https://craverush-app.vercel.app/)
 [![GitHub](https://img.shields.io/badge/View_source-1F241D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anweshasharma2095-lab/CraveRush)
 
 <br>
@@ -115,6 +115,6 @@ The frontend uses JavaScript Promises for simulated catalog loading and checkout
 
 ### Hungry yet? Find your next favorite bite.
 
-[Open CraveRush](https://crave-rush.vercel.app/) · [Browse the source](https://github.com/anweshasharma2095-lab/CraveRush)
+[Open CraveRush](https://craverush-app.vercel.app/) · [Browse the source](https://github.com/anweshasharma2095-lab/CraveRush)
 
 </div>
